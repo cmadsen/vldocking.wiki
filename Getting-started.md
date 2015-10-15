@@ -5,10 +5,10 @@ Application description
 
 The Swing application we are going to create is very simple, it will be composed of 4 dockables :
 
-    a Dockable for a text editor component.
-    a Dockable for a JTree component
-    a Dockable for a grid of buttons
-        and finally, a Dockable for a JTable 
+    +  a Dockable for a text editor component.
+    +  a Dockable for a JTree component
+    +  a Dockable for a grid of buttons
+      +  and finally, a Dockable for a JTable 
 
 This application being a kind of "Hello World", don't expect to get something useful from it (excepted your first knowledge of the framework).
 Source code
@@ -21,6 +21,7 @@ The TextEditor component
 
 This component is a JPanel containing a JScrollPane, containing a JTextArea. We start with a JPanel to be able to add other components inside later (a toolbar, for example).
 
+```java
     class MyTextEditor extends JPanel {
         JTextArea textArea = new JTextArea("A Text Area");
         public MyTextEditor() {
@@ -30,11 +31,12 @@ This component is a JPanel containing a JScrollPane, containing a JTextArea. We 
             add(jsp, BorderLayout.CENTER);
         }
     }
-
+```
 The JTree component
 
 This component is a simple JTree, and like for TextEditor, we will start with a JPanel containing a JScrollPane, containing the JTree, for extension purposes.
 
+```java
     class MyTree extends JPanel {
         JTree tree = new JTree();
         public MyTree() {
@@ -44,11 +46,13 @@ This component is a simple JTree, and like for TextEditor, we will start with a 
             add(jsp, BorderLayout.CENTER);
         }
     }
+```
 
 The Grid of Buttons component
 
 This component simulates a palette window, or any command component used to modify, say, the TextEditor contents.
 
+```java
     class MyGridOfButtons extends JPanel {
         public MyGridOfButtons() {
             setLayout(new FlowLayout(FlowLayout.TRAILING, 3, 3));
@@ -60,11 +64,12 @@ This component simulates a palette window, or any command component used to modi
             setPreferredSize(new Dimension(200,300));
         }
     }
-
+```
 The Table component
 
 This component is a JPanel containing a JScrollPane, containing a JTable.
 
+```java
    class MyJTable extends JPanel {
       JTable table = new JTable();
       public MyJTable() {
@@ -75,11 +80,11 @@ This component is a JPanel containing a JScrollPane, containing a JTable.
          add(jsp, BorderLayout.CENTER);
       }
    }
-
+```
 Creating the Frame
 
 Our frame object will be a standard JFrame subclass, with a main() method for testing purposes.
-
+```java
 public class MyFirstFrame extends JFrame {
 
    MyTextEditor editorPanel = new MyTextEditor();
@@ -107,7 +112,7 @@ public class MyFirstFrame extends JFrame {
       };  
    }
 }
-
+```
 Launching this application should give us something like that :
 
     My First Frame, without docking) 
