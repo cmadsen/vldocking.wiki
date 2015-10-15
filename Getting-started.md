@@ -5,10 +5,10 @@ Application description
 
 The Swing application we are going to create is very simple, it will be composed of 4 dockables :
 
-    +  a Dockable for a text editor component.
-    +  a Dockable for a JTree component
-    +  a Dockable for a grid of buttons
-      +  and finally, a Dockable for a JTable 
++  a Dockable for a text editor component.
++  a Dockable for a JTree component
++  a Dockable for a grid of buttons
+   +  and finally, a Dockable for a JTable 
 
 This application being a kind of "Hello World", don't expect to get something useful from it (excepted your first knowledge of the framework).
 Source code
@@ -114,6 +114,8 @@ public class MyFirstFrame extends JFrame {
 }
 ```
 Launching this application should give us something like that :
+
+
 
     My First Frame, without docking) 
 
