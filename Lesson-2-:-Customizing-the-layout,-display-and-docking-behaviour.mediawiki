@@ -1,7 +1,3 @@
-#summary Customizing the layout
-#sidebar TableOfContents
-=Lesson 2 : Customizing the layout, display and docking behaviour=
-
 This is the second part of the VLDocking Tutorial for Java Swing applications.
 
 In this second lesson, you will learn how to modifiy the contents and the behaviour of
@@ -115,7 +111,7 @@ The following code will add a title, a tooltip and and icon to the `MyTextEditor
 
 
 And here is a screenshot of the result :
-  [http://vldocking.googlecode.com/svn/wiki/frame7.jpg]
+  [frame7.jpg]
 
 
 
